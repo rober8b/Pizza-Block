@@ -19,11 +19,8 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-/* Force admin to always fill full screen, no black bars */
-html, body, #root, .App {
-  height: 100%;
-}
-
+/* .admin and the login screen fill the screen with min-height: 100vh.
+   (A global html/body/.App height rule here capped the public page at one screen.) */
 .admin {
   min-height: 100vh;
   width: 100%;

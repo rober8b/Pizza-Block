@@ -124,11 +124,6 @@ img {
 }
 
 /* Responsive */
-@media (max-width: 768px) {
-  .App {
-    padding-top: 60px;
-  }
-}
 
 /* Clase para ocultar elementos visualmente pero mantenerlos accesibles */
 .sr-only {

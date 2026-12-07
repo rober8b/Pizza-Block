@@ -1,5 +1,7 @@
 .navbar {
-  position: fixed;
+  /* Sticky keeps the bar pinned while scrolling but reserves its own height,
+     so the hero and the schedule banner never slide underneath it. */
+  position: sticky;
   top: 0;
   left: 0;
   right: 0;
