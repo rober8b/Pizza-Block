@@ -148,6 +148,8 @@
 .linea_div-img {
   max-width: 100%;
   height: auto;
+  /* Images are display:block globally (App.css), so text-align can't center them. */
+  margin: 0 auto;
 }
 
 /* Sin resultados */

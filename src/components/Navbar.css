@@ -5,6 +5,9 @@
   top: 0;
   left: 0;
   right: 0;
+  /* The closed mobile menu waits off-screen to the right; without this clip it
+     widens the page and shows a horizontal scrollbar. */
+  overflow-x: clip;
   background: rgb(15, 12, 12);
   backdrop-filter: blur(10px);
   z-index: 999;
